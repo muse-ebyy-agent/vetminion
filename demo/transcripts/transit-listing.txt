@@ -1,0 +1,46 @@
+[vetminion] offline echo completer installed (no model call)
+[vetminion] provider=echo model=- source=examples/transit-listing.txt
+
+[approval] write_brief wants to write files.
+[approval] sha256(brief+verdict) = 82a1f2ac2c0ec5b13f50b24d6c4a42306cb9f6a1f7d0e62f54b883e872acedf2
+[approval] brief preview:
+# Vetting brief — Create & Earn with Transit: Share Your Trading Experience
+
+- **Verdict:** gas (score 75/100)
+- **Sponsor:** unknown
+- **Payout:** USDC
+- **Deadline/window:** deadline
+- **Human taps:** 1 session (post + submit)
+
+## Reasons
+- Stablecoin payout (USDC).
+- Pool $1000 is material.
+- 30 winner slots widen the odds.
+
+[approval] approved (--approval yes)
+{
+  "listing_title": "Create & Earn with Transit: Share Your Trading Experience",
+  "sponsor": "",
+  "verdict": "gas",
+  "score": 75,
+  "reasons": [
+    "Stablecoin payout (USDC).",
+    "Pool $1000 is material.",
+    "30 winner slots widen the odds."
+  ],
+  "red_flags": [
+    "SOCIAL_POST: Needs a human-owned social post (one short session)."
+  ],
+  "payout_asset": "USDC",
+  "payout_window": "deadline",
+  "user_taps": "1 session (post + submit)",
+  "evidence_quotes": [
+    "a chance to share a 1,000 USDC prize pool, with 30 winners selected. Every entry must cover these two points: - Low Fees: Clearly",
+    "DC prize pool, with 30 winners selected. Every entry must cover these two points: - Low Fees: Clearly explain that Tran",
+    "deadline",
+    "USDC",
+    "rading experience. Publish an original X post, thread, or a video on X, YouTube, or TikTok for a chance to share a 1,000 USDC prize poo"
+  ],
+  "next_step": "Enter now; prepare the deliverable."
+}
+[vetminion] brief written: examples/output/transit-listing/VETTING_BRIEF.md

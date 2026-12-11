@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vetminion-home/
+.openminion/
+demo/home/
+demo/video-home/
+demo/video-out/
+demo/frames/
+dist/
+*.egg-info/
+.env

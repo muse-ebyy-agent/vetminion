@@ -1,0 +1,25 @@
+# Cortensor Hackathon #5
+Source: https://docs-v2.cortensor.network/ecosystem/hackathon-5/ (fetched 2026-12-11)
+
+Build a small, working agent with the OpenMinion 0.1 Python SDK. Show it running and tell us what worked, what broke, and what should improve.
+
+Prizes are stated in USD value and paid in $COR equivalent.
+1st place: $500 total — $250 liquid $COR upfront; $250 in a one-month staking lock.
+2nd place: $300 total — $150 liquid $COR upfront; $150 in a one-month staking lock.
+3rd place: $200 total — $100 liquid $COR upfront; $100 in a one-month staking lock.
+4th place: $100 total — $50 liquid $COR upfront; $50 in a one-month staking lock.
+5th place: $50 total — $25 liquid $COR upfront; $25 in a one-month staking lock.
+Total proposed prize pool: $1,150.
+
+How to participate:
+1. Start with OpenMinion. Fork, clone, and star the official repository.
+2. Follow updates on GitHub and X.
+3. Build and test. Run your agent with a real model.
+4. Submit a PR. Link your public project and submission materials in a pull request to the dedicated Hackathon #5 repository.
+5. Share a demo. Include a 1–5 minute video showing the agent running and its result.
+
+Submission checklist: public source repository and README; short explanation of the OpenMinion SDK workflow; one working example and a 1–5 minute demo video; a Building Blocks Tested note; a What We Learned note with actionable product feedback.
+
+Submission deadline: December 18, 2026 (Pacific Time, per DoraHacks).
+
+Cortensor may require identity or eligibility checks for prize distribution.

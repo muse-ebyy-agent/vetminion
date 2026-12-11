@@ -1,0 +1,46 @@
+[vetminion] offline echo completer installed (no model call)
+[vetminion] provider=echo model=- source=https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience
+
+[approval] write_brief wants to write files.
+[approval] sha256(brief+verdict) = 7ec5748fa4d166b7f246dc85ed419fd25990cf5e569dfde845c899261bff1e1d
+[approval] brief preview:
+# Vetting brief — Untitled listing
+
+- **Verdict:** gas (score 75/100)
+- **Sponsor:** unknown
+- **Payout:** USDC
+- **Deadline/window:** unstated
+- **Human taps:** 1 session (post + submit)
+
+## Reasons
+- Stablecoin payout (USDC).
+- Pool $1000 is material.
+- 30 winner slots widen the odds.
+
+[approval] approved (--approval yes)
+{
+  "listing_title": "Untitled listing",
+  "sponsor": "",
+  "verdict": "gas",
+  "score": 75,
+  "reasons": [
+    "Stablecoin payout (USDC).",
+    "Pool $1000 is material.",
+    "30 winner slots widen the odds.",
+    "Ledger memory: 4 prior vetting(s) for this sponsor/title."
+  ],
+  "red_flags": [
+    "SOCIAL_POST: Needs a human-owned social post (one short session)."
+  ],
+  "payout_asset": "USDC",
+  "payout_window": "",
+  "user_taps": "1 session (post + submit)",
+  "evidence_quotes": [
+    "a chance to share a 1,000 USDC prize pool , with 30 winners selected. What to Create Briefly introduce Transit and its main feature",
+    "C prize pool , with 30 winners selected. What to Create Briefly introduce Transit and its main features, then explore an",
+    "USDC",
+    "trading situations. Publish an original X post, thread, or a video on X, YouTube, or TikTok for a chance to share a 1,000 USDC prize poo"
+  ],
+  "next_step": "Enter now; prepare the deliverable."
+}
+[vetminion] brief written: examples/output/transit-live/VETTING_BRIEF.md
